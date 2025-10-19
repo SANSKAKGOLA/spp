@@ -1,0 +1,14 @@
+/* Minimal theme / branding */
+body { font-family: "Poppins", sans-serif; }
+.main { background-color: #0E1117; color: white; }
+h1, h2 { color: #00ADB5; }
+header img.logo { height: 48px; margin-right: 12px; }
+.container { padding: 16px; }
+.stButton>button { border-radius: 8px; padding: 8px 12px; }
+.metric { background: rgba(255,255,255,0.02); padding: 8px; border-radius: 8px; }
+
+
+/* small responsive tweaks */
+@media (max-width: 768px) {
+header img.logo { height: 36px; }
+}
